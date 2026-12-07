@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Check your warranty - Netpaq Technical Support</title>
+<style>
+:root{--ink:#12232e;--bg:#eef2f4;--card:#fff;--line:#dbe3e8;--accent:#0b7a86;--mut:#5b6b75;--bad:#b3261e;--ok:#1f9d55;--okbg:#e7f5ec;--warn:#b7791f;--warnbg:#fdf4e0;--sh:0 1px 2px #0b1f2a12,0 6px 18px #0b1f2a0d}
+@media(prefers-color-scheme:dark){:root{--ink:#e7eef1;--bg:#0e1920;--card:#15252e;--line:#2a3e49;--accent:#3cc1cf;--mut:#9db0ba;--bad:#ff8a80;--ok:#4cd388;--okbg:#14352a;--warn:#f0b64a;--warnbg:#3a2f14;--sh:0 1px 2px #0006}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif}
+svg{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{background:linear-gradient(180deg,#12232e,#0f1e27);color:#fff;padding:38px 20px 46px;border-bottom:4px solid #0b7a86}header div{max-width:860px;margin:auto}header b{letter-spacing:.14em;color:#6fd3de;font-size:13px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:10px 0 8px}header p{margin:0;color:#c3d3da;font-size:17px}header a{color:#8fe0ea;display:inline-block;margin-top:14px;font-size:15px}
+main{max-width:860px;margin:-26px auto 60px;padding:0 16px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px;box-shadow:var(--sh)}
+h2{font-size:17px;margin:0 0 14px;display:flex;gap:8px;align-items:center}h2 svg{color:var(--accent)}
+label{display:block;font-size:14px;font-weight:600}input{width:100%;margin:6px 0 14px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.g{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:620px){.g{grid-template-columns:1fr}}
+button.go{font:inherit;font-weight:600;border:0;border-radius:10px;padding:12px 24px;cursor:pointer;background:var(--accent);color:#fff}button.go:disabled{opacity:.55}
+#err{color:var(--bad);font-weight:600;margin:4px 0 10px}.mut{color:var(--mut);font-size:14px}
+.chip{display:inline-flex;gap:6px;align-items:center;padding:4px 14px;border-radius:20px;font-weight:700;font-size:14px;background:color-mix(in srgb,var(--c) 15%,transparent);color:var(--c)}
+.hero-top{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}.wno{font-size:30px;margin:0;line-height:1.1}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.meta span{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}.meta b{font-size:16px;word-break:break-word}
+.deliv{display:flex;gap:16px;align-items:flex-start;border-radius:14px;padding:20px 22px;margin-bottom:16px;border:1px solid}.deliv .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:24px;flex:none}
+.deliv.ok{background:var(--okbg);border-color:color-mix(in srgb,var(--ok) 40%,transparent)}.deliv.ok .ic{background:var(--ok);color:#fff}.deliv.ok h3{color:var(--ok)}
+.deliv.wait{background:var(--warnbg);border-color:color-mix(in srgb,var(--warn) 40%,transparent)}.deliv.wait .ic{background:var(--warn);color:#fff}.deliv.wait h3{color:var(--warn)}
+.deliv h3{margin:0 0 6px;font-size:19px}.deliv dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0}.deliv dt{color:var(--mut)}.deliv dd{margin:0;font-weight:700;word-break:break-word}
+.tl{list-style:none;margin:0;padding:0}.tl li{position:relative;padding:0 0 18px 38px}.tl li:last-child{padding-bottom:0}.tl li:before{content:"";position:absolute;left:11px;top:26px;bottom:-2px;width:2px;background:var(--line)}.tl li:last-child:before{display:none}
+.tl .dot{position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;background:var(--card);border:2px solid var(--line);color:var(--mut)}
+.tl li.done .dot{background:var(--ok);border-color:var(--ok);color:#fff}.tl li.cur .dot{background:var(--warn);border-color:var(--warn);color:#fff}.tl li.todo b{color:var(--mut)}.tl b{display:block}.tl small{color:var(--mut)}
+table{width:100%;border-collapse:collapse}td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border:0}.sn{font-family:Consolas,monospace;font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 8px;white-space:nowrap}
+.dev{padding:12px 0;border-bottom:1px solid var(--line)}.dev:last-child{border:0;padding-bottom:0}.dev:first-child{padding-top:0}.sns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.find{font-size:17px;margin:0}.pill{display:inline-block;margin-top:12px;padding:3px 12px;border-radius:16px;font-size:13px;font-weight:700;background:var(--bg);border:1px solid var(--line)}.pill.y{background:var(--okbg);color:var(--ok);border-color:transparent}
+@media(max-width:480px){.deliv{padding:16px}.deliv .ic{width:38px;height:38px;font-size:20px}.wno{font-size:26px}}
+</style></head><body><header><div><b>NETPAQ</b><h1>Check your warranty</h1><p>See where your device is in the warranty process.</p><a href="../">&larr; Submit a support ticket</a> &nbsp;&middot;&nbsp; <a href="../track/">Track a support ticket</a></div></header>
+<main>
+<form id="f" class="card" novalidate><h2><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>Find your warranty</h2><p class="mut" style="margin-top:0">For your privacy, enter your <b>Warranty number</b> and the <b>serial number</b> of one of the devices on that warranty (printed on the device or your receipt).</p>
+<div class="g"><label>Warranty number<input id="no" placeholder="WAR#001" autocomplete="off" autocapitalize="characters"></label><label>Device serial number<input id="sn" placeholder="e.g. G1VK4LK101316" autocomplete="off" autocapitalize="characters"></label></div>
+<div id="err" role="alert"></div><button class="go" id="go">Track warranty</button></form>
+<div id="out" style="display:none"></div></main>
+<script src="../assets/backend-config.js"></script><script>
+(function(){
+var $=function(s){return document.querySelector(s)},SC={Pending:'#d99100',Checked:'#2f6fed',Received:'#0b7a86'};
+var CHECK='<svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>',BOX='<svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>',CLOCK='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',LIST='<svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>',TOOL='<svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2.6-.6-.6-2.6z"/></svg>';
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function has(v){v=String(v||'').trim();return v&&v.toUpperCase()!=='NA'&&v.toUpperCase()!=='N/A'&&v!=='-'}
+function post(u,b){return fetch(NPBackend.url(u),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b),credentials:'omit'}).then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong. Please try again.');return j})})}
+var q=new URLSearchParams(location.search).get('no');if(q)$('#no').value=q.toUpperCase();
+window.addEventListener('error',function(){$('#err').textContent='This page had a problem. Please refresh it. If it happens again, contact Netpaq support.'});
+function view(t){var o=$('#out');o.style.display='block';var c=SC[t.status]||'#6b7b86',dv=t.delivery||{received:false,by:'',date:''},atRma=has(t.rma.sent_to)&&t.rma.sent_to!=='No';
+ var h='<div class="card"><div class="hero-top"><div><div class="eyebrow">Warranty</div><h1 class="wno" style="font-size:30px;margin:0">'+esc(t.warranty_no)+'</h1></div><span class="chip" style="--c:'+c+'">'+esc(t.status||'Registered')+'</span></div>'
+  +'<div class="meta"><div><span>Client</span><b>'+esc(t.client)+'</b></div><div><span>Received at Netpaq</span><b>'+(has(t.received)?esc(t.received):'-')+'</b></div><div><span>Issue resolved</span><b>'+(t.resolved==='Yes'?'Yes':'No')+'</b></div></div></div>';
+ if(dv.received){h+='<div class="deliv ok"><div class="ic">'+CHECK+'</div><div><h3>Received by client</h3><dl>'+(dv.by?'<dt>Received by</dt><dd>'+esc(dv.by)+'</dd>':'')+'<dt>Date</dt><dd>'+(has(dv.date)?esc(dv.date):'Not recorded')+'</dd></dl></div></div>'}
+ else{h+='<div class="deliv wait"><div class="ic">'+CLOCK+'</div><div><h3>Not yet returned to client</h3><p style="margin:0">'+(atRma&&!has(t.rma.return_date_to_rma)?'Your device is currently at the RMA stage ('+esc(t.rma.sent_to)+(has(t.rma.sent_date)?', sent on '+esc(t.rma.sent_date):'')+').':'We will update this page when your device is handed back.')+(has(dv.date)?'<br><span class="mut">Return date on file: '+esc(dv.date)+'</span>':'')+'</p></div></div>'}
+ var st=[];
+ st.push({s:'done',t:'Received at Netpaq',d:has(t.received)?t.received:''});
+ st.push({s:t.status==='Pending'?'cur':'done',t:'Status: '+(t.status||'Registered'),d:''});
+ if(atRma)st.push({s:'done',t:'Sent for RMA ('+t.rma.sent_to+')',d:t.rma.sent_date});
+ if(has(t.rma.return_date_to_rma))st.push({s:'done',t:'RMA return date',d:t.rma.return_date_to_rma});
+ st.push(dv.received?{s:'done',t:'Received by client',d:(has(dv.date)?dv.date:'')+(dv.by?(has(dv.date)?' - ':'')+'by '+dv.by:'')}:{s:'todo',t:'Return to client',d:'Pending'});
+ h+='<div class="card"><h2>'+LIST+'Progress</h2><ul class="tl">'+st.map(function(x){return'<li class="'+x.s+'"><span class="dot">'+(x.s==='done'?CHECK:'')+'</span><b>'+esc(x.t)+'</b>'+(has(x.d)?'<small>'+esc(x.d)+'</small>':'')+'</li>'}).join('')+'</ul>'+(has(t.rma.replacement_serial)?'<p class="mut" style="margin:14px 0 0">Replacement device serial: <span class="sn">'+esc(t.rma.replacement_serial)+'</span></p>':'')+'</div>';
+ h+='<div class="card"><h2>'+BOX+'Your device'+(t.devices.length>1?'s':'')+'</h2><div class="devs">'+t.devices.map(function(d){var sl=(d.serials&&d.serials.length)?d.serials:(has(d.serial)?[d.serial]:[]);return'<div class="dev"><b>'+esc(d.model||'Device')+'</b><div class="sns">'+(sl.length?sl.map(function(s){return'<span class="sn">'+esc(s)+'</span>'}).join(''):'<span class="mut">No serial recorded</span>')+'</div></div>'}).join('')+'</div></div>';
+ h+='<div class="card"><h2>'+TOOL+'Technician findings</h2><p class="find">'+(has(t.issue)?esc(t.issue):'<span class="mut">Not recorded yet.</span>')+'</p><span class="pill '+(t.resolved==='Yes'?'y':'')+'">Resolved: '+(t.resolved==='Yes'?'Yes':'No')+'</span></div>';
+ o.innerHTML=h;o.scrollIntoView&&o.scrollIntoView({behavior:'smooth'})}
+$('#f').addEventListener('submit',function(e){e.preventDefault();var err=$('#err'),b=$('#go');err.textContent='';var no=$('#no').value.trim(),sn=$('#sn').value.trim();
+ if(!no||!sn){err.textContent='Please enter both your Warranty number and a device serial number.';return}b.disabled=true;
+ post('/api/public/warranty/track',{warranty_no:no,serial:sn}).then(view).catch(function(x){$('#out').style.display='none';err.textContent=x.message.indexOf('Failed')>-1?'Could not reach the support server. Please try again.':x.message}).then(function(){b.disabled=false})});
+})();
+</script><script src="../assets/netai-widget.js" defer></script></body></html>
