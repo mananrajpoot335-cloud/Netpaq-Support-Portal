@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://syndicate-century-bar-quarters.trycloudflare.com';
+  var BACKEND_BASE = 'https://pension-possibility-resources-intelligence.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
