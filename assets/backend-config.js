@@ -1,7 +1,7 @@
-﻿(function () {
+(function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://soldiers-shareware-searches-treasures.trycloudflare.com';
+  var BACKEND_BASE = 'https://mixing-borough-instructional-burke.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
