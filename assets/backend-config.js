@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://mixing-borough-instructional-burke.trycloudflare.com';
+  var BACKEND_BASE = 'https://sport-maybe-walt-latter.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
