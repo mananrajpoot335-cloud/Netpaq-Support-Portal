@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://subscribers-wallet-mins-boc.trycloudflare.com';
+  var BACKEND_BASE = 'https://syndicate-century-bar-quarters.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
