@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://liked-stays-moreover-clicks.trycloudflare.com';
+  var BACKEND_BASE = 'https://measurement-gnu-other-staying.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
