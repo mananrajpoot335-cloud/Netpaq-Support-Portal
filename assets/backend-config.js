@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://leading-starter-ftp-slots.trycloudflare.com';
+  var BACKEND_BASE = 'https://latest-owner-loop-vcr.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
