@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://earned-mechanical-clarke-louisiana.trycloudflare.com';
+  var BACKEND_BASE = 'https://liked-stays-moreover-clicks.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
