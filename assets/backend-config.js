@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://nobody-emphasis-queue-interactions.trycloudflare.com';
+  var BACKEND_BASE = 'https://buffalo-offices-promises-optimization.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
