@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://buffalo-offices-promises-optimization.trycloudflare.com';
+  var BACKEND_BASE = 'https://board-instructional-alter-deadline.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
