@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://westminster-mask-stay-effects.trycloudflare.com';
+  var BACKEND_BASE = 'https://arkansas-segments-winners-answered.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
