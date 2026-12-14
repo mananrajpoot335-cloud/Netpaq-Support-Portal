@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://wesley-annie-accordance-felt.trycloudflare.com';
+  var BACKEND_BASE = 'https://westminster-mask-stay-effects.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
