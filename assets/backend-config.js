@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://governing-suggestion-cds-indexes.trycloudflare.com';
+  var BACKEND_BASE = 'https://wesley-annie-accordance-felt.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
