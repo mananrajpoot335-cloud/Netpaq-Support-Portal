@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://board-instructional-alter-deadline.trycloudflare.com';
+  var BACKEND_BASE = 'https://english-sie-protocol-wife.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
