@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://instant-activated-manner-chorus.trycloudflare.com';
+  var BACKEND_BASE = 'https://advertise-real-cables-punk.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
