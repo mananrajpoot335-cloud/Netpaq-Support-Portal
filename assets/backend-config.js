@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://guys-tax-demo-fiber.trycloudflare.com';
+  var BACKEND_BASE = 'https://context-vendor-instead-adequate.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
