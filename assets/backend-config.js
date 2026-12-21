@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BACKEND_BASE = 'https://jokes-dist-ministries-holder.trycloudflare.com';
+  var BACKEND_BASE = 'https://relay-mhz-symposium-bay.trycloudflare.com';
 
   function localDefault() {
     var h = location.hostname;
